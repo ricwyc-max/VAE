@@ -162,3 +162,4 @@ python VAE.py
 1. [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114) - VAE原始论文
 2. [PyTorch官方文档](https://pytorch.org/docs/stable/index.html)
 3. [FashionMNIST数据集介绍](https://github.com/zalandoresearch/fashion-mnist)
+3. [VAE缺陷](./VAE缺陷.md)
